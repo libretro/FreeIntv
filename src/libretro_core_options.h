@@ -79,6 +79,20 @@ struct retro_core_option_v2_definition option_defs_us[] = {
       "right"
    },
    {
+      "freeintv_dual_controllers",
+      "Dual Controllers",
+      NULL,
+      "Player 1's right stick drives the other controller's keypad, so games like Night Stalker can move and fire at once.",
+      NULL,
+      "input",
+      {
+         { "disabled", NULL },
+         { "enabled",  NULL },
+         { NULL, NULL },
+      },
+      "disabled"
+   },
+   {
       "freeintv_multiscreen_overlay",
       "Onscreen Interactive Keypad Overlays (Restart and Touchscreen/Mouse Required)",
       NULL,
